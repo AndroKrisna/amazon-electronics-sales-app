@@ -1,0 +1,271 @@
+{
+  "data": {
+    "baris_csv": 42675,
+    "listing": 7277,
+    "fitur_model": 24,
+    "kategori": 15,
+    "latih": 5821,
+    "uji": 1456,
+    "target_kosong_pct": 24.630345635618042,
+    "target_min": 50,
+    "awal": "2025-08-21",
+    "akhir": "2025-08-30"
+  },
+  "kategori": [
+    {
+      "kelompok": "Other Electronics",
+      "listing": 1344,
+      "total": 2611050.0,
+      "median": 500.0
+    },
+    {
+      "kelompok": "Laptops",
+      "listing": 1693,
+      "total": 2317350.0,
+      "median": 300.0
+    },
+    {
+      "kelompok": "Phones",
+      "listing": 1257,
+      "total": 1403350.0,
+      "median": 500.0
+    },
+    {
+      "kelompok": "Power & Batteries",
+      "listing": 295,
+      "total": 1115050.0,
+      "median": 700.0
+    },
+    {
+      "kelompok": "Chargers & Cables",
+      "listing": 467,
+      "total": 568600.0,
+      "median": 500.0
+    },
+    {
+      "kelompok": "Cameras",
+      "listing": 605,
+      "total": 479750.0,
+      "median": 300.0
+    },
+    {
+      "kelompok": "TV & Display",
+      "listing": 463,
+      "total": 474250.0,
+      "median": 300.0
+    },
+    {
+      "kelompok": "Storage",
+      "listing": 198,
+      "total": 307050.0,
+      "median": 500.0
+    },
+    {
+      "kelompok": "Printers & Scanners",
+      "listing": 146,
+      "total": 180700.0,
+      "median": 300.0
+    },
+    {
+      "kelompok": "Networking",
+      "listing": 170,
+      "total": 167350.0,
+      "median": 300.0
+    },
+    {
+      "kelompok": "Headphones",
+      "listing": 134,
+      "total": 119200.0,
+      "median": 300.0
+    },
+    {
+      "kelompok": "Speakers",
+      "listing": 213,
+      "total": 102250.0,
+      "median": 300.0
+    },
+    {
+      "kelompok": "Wearables",
+      "listing": 74,
+      "total": 86950.0,
+      "median": 300.0
+    },
+    {
+      "kelompok": "Gaming",
+      "listing": 139,
+      "total": 75750.0,
+      "median": 300.0
+    },
+    {
+      "kelompok": "Smart Home",
+      "listing": 79,
+      "total": 74400.0,
+      "median": 300.0
+    }
+  ],
+  "promosi": [
+    {
+      "kelompok": "Organik",
+      "listing": 7100,
+      "total": 9383250.0,
+      "median": 400.0
+    },
+    {
+      "kelompok": "Sponsored",
+      "listing": 177,
+      "total": 699800.0,
+      "median": 500.0
+    }
+  ],
+  "diskon": [
+    {
+      "kelompok": "0% atau di bawah",
+      "listing": 4603,
+      "total": 5486800.0,
+      "median": 300.0
+    },
+    {
+      "kelompok": ">0–15%",
+      "listing": 1033,
+      "total": 1297300.0,
+      "median": 400.0
+    },
+    {
+      "kelompok": ">15–30%",
+      "listing": 1058,
+      "total": 1949300.0,
+      "median": 500.0
+    },
+    {
+      "kelompok": ">30%",
+      "listing": 583,
+      "total": 1349650.0,
+      "median": 500.0
+    }
+  ],
+  "badge": [
+    {
+      "kelompok": "Amazon's Choice",
+      "listing": 152,
+      "rating": 4.6,
+      "ulasan": 1377.0,
+      "median": 500.0
+    },
+    {
+      "kelompok": "Best Seller",
+      "listing": 192,
+      "rating": 4.6,
+      "ulasan": 10143.5,
+      "median": 4000.0
+    },
+    {
+      "kelompok": "No Badge",
+      "listing": 6915,
+      "rating": 4.5,
+      "ulasan": 989.0,
+      "median": 400.0
+    },
+    {
+      "kelompok": "Promo",
+      "listing": 18,
+      "rating": 4.5,
+      "ulasan": 268.5,
+      "median": 300.0
+    }
+  ],
+  "diskon_spearman": 0.16147855018985813,
+  "skor_model": [
+    {
+      "model": "Baseline (median)",
+      "r2_latih": -0.0002942666119276627,
+      "r2_uji": -0.0011734916968024756,
+      "mae": 1357.5549450549456,
+      "rmse": 5886.627493035232,
+      "mdape": 80.0
+    },
+    {
+      "model": "Regresi Linear",
+      "r2_latih": 0.48865766382091413,
+      "r2_uji": 0.501080495255781,
+      "mae": 1171.7859495207924,
+      "rmse": 5397.548470324532,
+      "mdape": 60.71616031483036
+    },
+    {
+      "model": "Random Forest (tuned)",
+      "r2_latih": 0.61283346737023,
+      "r2_uji": 0.5284883226290362,
+      "mae": 1117.0762859757688,
+      "rmse": 4985.755603283248,
+      "mdape": 58.69473575714119
+    },
+    {
+      "model": "Gradient Boosting (tuned)",
+      "r2_latih": 0.5376549492063787,
+      "r2_uji": 0.5351597714606767,
+      "mae": 1106.902968022672,
+      "rmse": 5030.330996353969,
+      "mdape": 57.444566352899095
+    }
+  ],
+  "galat": [
+    {
+      "kelompok": "1–100",
+      "listing": 365,
+      "mae": 128.73109884524467,
+      "bias": 125.9465621301792
+    },
+    {
+      "kelompok": "101–500",
+      "listing": 612,
+      "mae": 225.74716607287067,
+      "bias": 117.13415506989104
+    },
+    {
+      "kelompok": "501–1.000",
+      "listing": 252,
+      "mae": 560.4689230878294,
+      "bias": -86.35164920865921
+    },
+    {
+      "kelompok": "Di atas 1.000",
+      "listing": 227,
+      "mae": 5661.975489461526,
+      "bias": -5484.702347960657
+    }
+  ],
+  "fitur": [
+    {
+      "fitur": "log_reviews",
+      "delta_r2": 0.45487227387534324
+    },
+    {
+      "fitur": "log_price",
+      "delta_r2": 0.1907235291358472
+    },
+    {
+      "fitur": "badge_Best Seller",
+      "delta_r2": 0.017653571118604883
+    },
+    {
+      "fitur": "product_rating",
+      "delta_r2": 0.012513170964477483
+    },
+    {
+      "fitur": "product_category_Laptops",
+      "delta_r2": 0.006548196075100732
+    },
+    {
+      "fitur": "product_category_Power & Batteries",
+      "delta_r2": 0.003358549655693999
+    },
+    {
+      "fitur": "badge_No Badge",
+      "delta_r2": 0.003331146714897226
+    },
+    {
+      "fitur": "discount_percentage",
+      "delta_r2": 0.0026983034755637013
+    }
+  ]
+}
